@@ -1,6 +1,6 @@
 cask "px7-markdown-web-clipper" do
-  version "1.0.10"
-  sha256 "62e80cb73a52566c934be7bfd96089b7b41f673a70936322d76c51de9c3951f7"
+  version "1.0.12"
+  sha256 "b6ddec1574bebfd64acd809554eb1094cd1dec3d31bf431f12afe5dec931289f"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-markdown-web-clipper-#{version}/PX7MarkdownWebClipper-#{version}.zip"
   name "PX7 Markdown Web Clipper"
