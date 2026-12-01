@@ -1,6 +1,6 @@
 cask "px7-pocketlauncher" do
-  version "1.751"
-  sha256 "6b7e431af53e8141d0300a4eacc7ce59e0006b6dc831959e67092984a265089b"
+  version "1.752"
+  sha256 "c5bb6743f53211c76107d47d7a4e9808682f3c4a0350db4c2c99c35ca476d703"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/pocketlauncher-#{version}/PocketLauncher.zip"
   name "PocketLauncher"
