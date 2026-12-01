@@ -1,6 +1,6 @@
 cask "px7-image-compress" do
-  version "1.0.3"
-  sha256 "b105aca9dd4dc11eb04645c4685ceb5b168496d93626f48148d29c4375da8ab1"
+  version "1.0.5"
+  sha256 "80ce53a951b9d616f507bdad9dfef7d5c00ff28e8ea3c896bea4b1665dab1c08"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-image-compress-#{version}/PX7ImageCompress-#{version}.zip"
   name "PX7 Image Compress"

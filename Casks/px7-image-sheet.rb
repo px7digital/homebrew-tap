@@ -1,6 +1,6 @@
 cask "px7-image-sheet" do
-  version "1.1.0"
-  sha256 "385f71d51baa6a816e0fae18d945b7c08252c391d1be5775e65e2a7065e8096a"
+  version "1.1.2"
+  sha256 "6159f8976a3fb339a135f1482a69395e8b25647bf82b2ece25cfa080664b9692"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-image-sheet-#{version}/PX7ImageSheet-#{version}.zip"
   name "PX7 Image Sheet"
