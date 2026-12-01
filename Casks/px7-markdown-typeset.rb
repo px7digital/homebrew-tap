@@ -1,6 +1,6 @@
 cask "px7-markdown-typeset" do
-  version "1.3.13"
-  sha256 "0a332ebee765f65b3f5697ff4b6300aaf4388dce6e82674e92ec36174574161e"
+  version "1.3.15"
+  sha256 "d27492fb4739a8b253d328fbea8888ee7885a2c00f87d55f59cbb66956728ce6"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-markdown-typeset-#{version}/PX7MarkdownTypeset-#{version}.zip"
   name "PX7 Markdown Typeset"
