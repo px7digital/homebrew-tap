@@ -1,6 +1,6 @@
 cask "px7-pdf-redact" do
-  version "1.0.2"
-  sha256 "ca1c6d987803697affbc8210dfa16f6adbe95f66c60d8228adf42878ba829df3"
+  version "1.0.4"
+  sha256 "5fa6b049964dbdd754ea723342071be8b27ae87d42cbac61b4332865c5a1b4ae"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-pdf-redact-#{version}/PX7PDFRedact-#{version}.zip"
   name "PX7 PDF Redact"

@@ -1,6 +1,6 @@
 cask "px7-pdf-convert" do
-  version "1.0.2"
-  sha256 "52754ac1bd778c2faf02ed2fc56e55291493c1dd582d83705ea460c503ee448b"
+  version "1.0.4"
+  sha256 "b112be2c5cc3bc6a6591e40985e5e1fe79b946ade318b11c932ae24a24c99d7f"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-pdf-convert-#{version}/PX7PDFConvert-#{version}.zip"
   name "PX7 PDF Convert"

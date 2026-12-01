@@ -1,6 +1,6 @@
 cask "px7-pdf-protect" do
-  version "1.0.1"
-  sha256 "aa3564cc836f32b77fecd6eafc3816c76a376976e99489744c95c0f930f0d4e9"
+  version "1.0.3"
+  sha256 "aa2b23e322f16ee7ffd8a757f25355881954700d80a6306914053061a1f22492"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-pdf-protect-#{version}/PX7PDFProtect-#{version}.zip"
   name "PX7 PDF Protect"

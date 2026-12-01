@@ -1,6 +1,6 @@
 cask "px7-pdf-ocr" do
-  version "1.0.1"
-  sha256 "57772e8dc5edab1f7a0339a6c23a05dc86ac1c249292e5a2e2e1192f232669dc"
+  version "1.0.3"
+  sha256 "7c789d778bb89627c9765b497c36abbfd9d2b720348627365b2eb4d697c6a6b8"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-pdf-ocr-#{version}/PX7PDFOCR-#{version}.zip"
   name "PX7 PDF OCR"
