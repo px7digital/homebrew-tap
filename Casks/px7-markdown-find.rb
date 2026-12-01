@@ -1,6 +1,6 @@
 cask "px7-markdown-find" do
-  version "1.0.8"
-  sha256 "60a0cbedbbf059e1dec71f694905117334aaf8cc717a1dd7c902a152b893be93"
+  version "1.0.10"
+  sha256 "b251a098596ed7324af5061ea68b68b6bb14a982744b4601ed2f23522ea8e8f9"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-markdown-find-#{version}/PX7MarkdownFind-#{version}.zip"
   name "PX7 Markdown Find"
