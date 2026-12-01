@@ -1,6 +1,6 @@
 cask "px7-audio-recorder" do
-  version "1.0.3"
-  sha256 "c6b377e15fac58f18451e0d6c9f0575b3ebb89b12e6a4ac32916bc751fbd1477"
+  version "1.0.5"
+  sha256 "0722520fa3c472f2ba414606ce085b48d6a7a0e40e523c411ac5cfdd21229679"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-audio-recorder-#{version}/PX7AudioRecorder-#{version}.zip"
   name "PX7 Audio Recorder"
