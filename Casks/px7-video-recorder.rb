@@ -1,6 +1,6 @@
 cask "px7-video-recorder" do
-  version "1.0.31"
-  sha256 "a2a2e1bbea7b948398aa9a58af592c59b563fd9376b8d40b7b48941955942189"
+  version "1.0.32"
+  sha256 "33d94291cabe890f3e221240fc2dc34c60f03dfecf8723c00d16eb9b4c09f750"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-video-recorder-#{version}/PX7VideoRecorder-#{version}.zip"
   name "PX7 Video Recorder"
