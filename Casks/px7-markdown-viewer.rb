@@ -1,6 +1,6 @@
 cask "px7-markdown-viewer" do
-  version "1.3.14"
-  sha256 "663029a904d6bfcf813a67ee10c7f790dece70f69d1b92f70e52062650cfa7ee"
+  version "1.3.15"
+  sha256 "bf8834e854a89843aa1710ec915e58fc8dbe3f355cb85f8c425a51767bc407f3"
 
   url "https://github.com/px7digital/homebrew-tap/releases/download/px7-markdown-viewer-#{version}/PX7MarkdownViewer-#{version}.zip"
   name "PX7 Markdown Viewer"
